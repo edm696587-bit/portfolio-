@@ -1,0 +1,70 @@
+:root{
+  --bg: #c2d6fc;       
+  --card: #ffffff;     
+  --ink: #1b3b67;      
+  --muted: #557fd2;    
+  --line: #779dd2;     
+}
+
+body {
+  background: var(--bg);
+  
+}
+
+.section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+
+
+}
+.bio h4{
+  
+  width: 3rem;
+  color: var(--muted);
+  border-bottom: 2px solid var(--line);
+
+}   
+.header{
+  background-color: #8fadd7;
+  margin-bottom: 2px;
+
+}
+
+.section h2 {
+  text-transform: uppercase;
+  letter-spacing: .96px;
+  color: var(--muted);
+  border-bottom: 2px solid var(--line);
+  padding-bottom: .5rem;
+}
+
+.item h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+.item p {
+  color: var(--muted);
+}
+
+.section ul {
+  list-style: none;
+  padding-left: 0;
+}
+.section li {
+  margin: 6px 0;
+}
+
+.bio {
+  
+  border: 2px solid var(--line);
+ border-radius: 14px;
+width: 88%;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+margin-left: 50px;
+  background: var(--card);
+
+}
